@@ -16,13 +16,13 @@ configs:
 
 # Home EV Charger Prices and Specs
 
-The complete catalog behind EV Charger Index (https://evchargerindex.com/), as one CSV file: 246 home EV chargers with their manufacturer specifications and, where we have one, the verified retail price range. It is the same data the site renders, exported by the same build. Free to use with attribution.
+The complete catalog behind EV Charger Index (https://evchargerindex.com/), as one CSV file: 255 home EV chargers with their manufacturer specifications and, where we have one, the verified retail price range. It is the same data the site renders, exported by the same build. Free to use with attribution.
 
-As of: prices verified 2026-11-02; export generated 2026-11-02. 156 of the 246 models carry a verified price range; the rest have blank price cells rather than estimates, which is the same rule the site follows. This copy is refreshed monthly from the site; the live file at https://evchargerindex.com/data/ is always the newest.
+As of: prices verified 2026-12-02; export generated 2026-12-02. 150 of the 255 models carry a verified price range; the rest have blank price cells rather than estimates, which is the same rule the site follows. This copy is refreshed monthly from the site; the live file at https://evchargerindex.com/data/ is always the newest.
 
 ## Files
 
-- `evchargerindex-catalog.csv`: 246 rows, 18 columns, exactly as served at https://evchargerindex.com/data/
+- `evchargerindex-catalog.csv`: 255 rows, 18 columns, exactly as served at https://evchargerindex.com/data/
 - `evchargerindex-catalog.json`: the same rows as JSON records; a blank CSV cell is null here
 
 ## Fields

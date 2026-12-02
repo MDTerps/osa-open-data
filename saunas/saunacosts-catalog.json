@@ -3,8 +3,8 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "SaunaCosts, https://saunacosts.com/",
- "prices_verified": "2026-11-02",
- "generated": "2026-11-02",
+ "prices_verified": "2026-12-02",
+ "generated": "2026-12-02",
  "rows": [
   {
    "brand": "Almost Heaven",
@@ -17,8 +17,8 @@
    "wood_type": "Nordic Spruce (raw, untreated)",
    "exterior_dimensions": "86 x 125 x 92 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 10722,
-   "price_high": 10722,
+   "price_low": 10504.2,
+   "price_high": 10504.2,
    "source_page": "https://saunacosts.com/items/almost-heaven-allegheny-6-person-cabin-sauna/"
   },
   {
@@ -47,8 +47,8 @@
    "wood_type": "Nordic Spruce",
    "exterior_dimensions": "156 x 125 x 92 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 12650,
-   "price_high": 12650,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/almost-heaven-appalachia-6-person-cabin-sauna/"
   },
   {
@@ -77,8 +77,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "69 7/8 x 47 1/8 in (approx 5.8 x 3.9 ft)",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 4260,
-   "price_high": 4818,
+   "price_low": 4119,
+   "price_high": 4816,
    "source_page": "https://saunacosts.com/items/almost-heaven-auburn-2-3-person-indoor-sauna/"
   },
   {
@@ -93,7 +93,7 @@
    "exterior_dimensions": "78″W x 71″D x 75⅜″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5303,
-   "price_high": 6002,
+   "price_high": 5874,
    "source_page": "https://saunacosts.com/items/almost-heaven-audra-2-4-person-canopy-barrel-sauna/"
   },
   {
@@ -138,7 +138,7 @@
    "exterior_dimensions": "86″W x 63″D x 77⅝″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5337,
-   "price_high": 6036,
+   "price_high": 7099.99,
    "source_page": "https://saunacosts.com/items/almost-heaven-bridgeport-6-person-indoor-sauna/"
   },
   {
@@ -182,8 +182,8 @@
    "wood_type": "Western Red Cedar",
    "exterior_dimensions": "84.25 x 71 x 86.88 in",
    "warranty_years_display": null,
-   "price_low": 7499.99,
-   "price_high": 7499.99,
+   "price_low": 5799.99,
+   "price_high": 5799.99,
    "source_page": "https://saunacosts.com/items/almost-heaven-escape-6-person-outdoor-sauna/"
   },
   {
@@ -212,8 +212,8 @@
    "wood_type": "Pine",
    "exterior_dimensions": "88 13/16 x 96 1/16 in (approx 7.4 x 8 ft)",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 17653,
-   "price_high": 17653,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/almost-heaven-evander-half-moon-canopy-barrel-sauna-harvia-collection/"
   },
   {
@@ -258,7 +258,7 @@
    "exterior_dimensions": "71½″W x 71½″D x 77⅝″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5078,
-   "price_high": 5777,
+   "price_high": 6099.99,
    "source_page": "https://saunacosts.com/items/almost-heaven-grayson-4-person-indoor-sauna/"
   },
   {
@@ -273,7 +273,7 @@
    "exterior_dimensions": "63″W x 45¼″D x 80⁵⁄₁₆″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 4769,
-   "price_high": 5468,
+   "price_high": 5459,
    "source_page": "https://saunacosts.com/items/almost-heaven-hillsboro-2-person-indoor-sauna/"
   },
   {
@@ -288,7 +288,7 @@
    "exterior_dimensions": "81 x 81 x 80 in",
    "warranty_years_display": null,
    "price_low": 9013,
-   "price_high": 9712,
+   "price_high": 9309,
    "source_page": "https://saunacosts.com/items/almost-heaven-himalaya-corner-4-5-person/"
   },
   {
@@ -332,8 +332,8 @@
    "wood_type": "Rustic Cedar",
    "exterior_dimensions": "69.88 x 47.13 x 77.63 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 6840,
-   "price_high": 6840,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/almost-heaven-hinton-2-3-person-infrared-sauna/"
   },
   {
@@ -362,8 +362,8 @@
    "wood_type": "Pine",
    "exterior_dimensions": "88 13/16 x 72 7/16 in (approx 7.4 x 6 ft)",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 14132,
-   "price_high": 14132,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/almost-heaven-kuuma-4-6-person-classic-barrel-sauna-harvia-collection/"
   },
   {
@@ -377,8 +377,8 @@
    "wood_type": "Rustic Cedar",
    "exterior_dimensions": "53.25 x 36 x 77.63 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 4199.99,
+   "price_high": 4199.99,
    "source_page": "https://saunacosts.com/items/almost-heaven-laurel-1-person-infrared-sauna/"
   },
   {
@@ -393,7 +393,7 @@
    "exterior_dimensions": "7 x 8 ft",
    "warranty_years_display": null,
    "price_low": 6358,
-   "price_high": 10239,
+   "price_high": 7374,
    "source_page": "https://saunacosts.com/items/almost-heaven-lewisburg-6-8-person-barrel-sauna/"
   },
   {
@@ -407,8 +407,8 @@
    "wood_type": "Rustic Red Cedar",
    "exterior_dimensions": "53¼″W x 36″D x 77⅝″H",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 3885,
-   "price_high": 4571,
+   "price_low": 3755,
+   "price_high": 4984.07,
    "source_page": "https://saunacosts.com/items/almost-heaven-logan-1-person-indoor-sauna/"
   },
   {
@@ -423,7 +423,7 @@
    "exterior_dimensions": "65″W x 53″D x 77⅝″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 4515,
-   "price_high": 5799.99,
+   "price_high": 5212,
    "source_page": "https://saunacosts.com/items/almost-heaven-madison-2-3-person-indoor-sauna/"
   },
   {
@@ -468,7 +468,7 @@
    "exterior_dimensions": "83 1/4 x 63 3/4 in (approx 6.9 x 5.3 ft)",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5465,
-   "price_high": 6164,
+   "price_high": 6069,
    "source_page": "https://saunacosts.com/items/almost-heaven-oasis-4-person-indoor-sauna/"
   },
   {
@@ -483,7 +483,7 @@
    "exterior_dimensions": "84\" W x 80\" D x 81\" H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 8939,
-   "price_high": 9638,
+   "price_high": 9527,
    "source_page": "https://saunacosts.com/items/almost-heaven-olympus/"
   },
   {
@@ -497,8 +497,8 @@
    "wood_type": null,
    "exterior_dimensions": "81⅞″W x 81⅞″D x 80⁵⁄₁₆″H",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 6739,
-   "price_high": 7438,
+   "price_low": 6738.9,
+   "price_high": 7130,
    "source_page": "https://saunacosts.com/items/almost-heaven-patterson-6-person-indoor-sauna/"
   },
   {
@@ -513,7 +513,7 @@
    "exterior_dimensions": "6 x 6 ft",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5303,
-   "price_high": 6060,
+   "price_high": 6242.6,
    "source_page": "https://saunacosts.com/items/almost-heaven-pinnacle-4-person-barrel-sauna/"
   },
   {
@@ -528,7 +528,7 @@
    "exterior_dimensions": "78 x 94 x 75.38 in",
    "warranty_years_display": null,
    "price_low": 6252,
-   "price_high": 7251,
+   "price_high": 7179,
    "source_page": "https://saunacosts.com/items/almost-heaven-princeton-6-person-barrel-sauna/"
   },
   {
@@ -543,7 +543,7 @@
    "exterior_dimensions": "71½″W x 62¾″D x 77⅝″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5127,
-   "price_high": 6299.99,
+   "price_high": 5649,
    "source_page": "https://saunacosts.com/items/almost-heaven-rainelle-4-person-indoor-sauna/"
   },
   {
@@ -603,7 +603,7 @@
    "exterior_dimensions": "7 x 7 ft",
    "warranty_years_display": "Limited lifetime",
    "price_low": 6191,
-   "price_high": 8844,
+   "price_high": 6904,
    "source_page": "https://saunacosts.com/items/almost-heaven-seneca-6-person-barrel-sauna/"
   },
   {
@@ -618,7 +618,7 @@
    "exterior_dimensions": "57 3/4 x 63 3/4 in (approx 4.8 x 5.3 ft)",
    "warranty_years_display": "Limited lifetime",
    "price_low": 4252,
-   "price_high": 4951,
+   "price_high": 4948,
    "source_page": "https://saunacosts.com/items/almost-heaven-serena-3-person-indoor-sauna/"
   },
   {
@@ -633,7 +633,7 @@
    "exterior_dimensions": "82 3/8 x 119 in",
    "warranty_years_display": "Limited lifetime",
    "price_low": 7455,
-   "price_high": 11049,
+   "price_high": 8972,
    "source_page": "https://saunacosts.com/items/almost-heaven-shenandoah-4-person-barrel-sauna/"
   },
   {
@@ -647,8 +647,8 @@
    "wood_type": "Nordic Spruce",
    "exterior_dimensions": "128 x 112 in (approx 10.7 x 9.3 ft)",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 12634,
-   "price_high": 14233,
+   "price_low": 11181,
+   "price_high": 12634,
    "source_page": "https://saunacosts.com/items/almost-heaven-solide-compact-4-6-person-cabin-sauna/"
   },
   {
@@ -663,7 +663,7 @@
    "exterior_dimensions": "57 3/4 x 52 1/4 in (approx 4.8 x 4.4 ft)",
    "warranty_years_display": "Limited lifetime",
    "price_low": 4192,
-   "price_high": 5867,
+   "price_high": 4869,
    "source_page": "https://saunacosts.com/items/almost-heaven-spectacle-2-person-indoor-sauna/"
   },
   {
@@ -678,7 +678,7 @@
    "exterior_dimensions": null,
    "warranty_years_display": null,
    "price_low": 4515,
-   "price_high": 6016,
+   "price_high": 5214,
    "source_page": "https://saunacosts.com/items/almost-heaven-sutton-2-person-indoor-sauna/"
   },
   {
@@ -692,7 +692,7 @@
    "wood_type": "Pine",
    "exterior_dimensions": "88 13/16 x 72 7/16 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 15273,
+   "price_low": 10691.1,
    "price_high": 15273,
    "source_page": "https://saunacosts.com/items/almost-heaven-takoa-half-moon-classic-barrel-sauna-harvia-collection/"
   },
@@ -723,7 +723,7 @@
    "exterior_dimensions": "83 1/4 x 72 1/4 in",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5723,
-   "price_high": 8176,
+   "price_high": 6298,
    "source_page": "https://saunacosts.com/items/almost-heaven-titan-6-person-indoor-sauna/"
   },
   {
@@ -737,8 +737,8 @@
    "wood_type": null,
    "exterior_dimensions": "76.56 x 73.44 x 80.31 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 6463.8,
+   "price_high": 6463.8,
    "source_page": "https://saunacosts.com/items/almost-heaven-tyrol-indoor-sauna-harvia-collection/"
   },
   {
@@ -767,8 +767,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "78 x 59 x 75.38 in",
    "warranty_years_display": null,
-   "price_low": 4922,
-   "price_high": 5699.99,
+   "price_low": 4665,
+   "price_high": 5522,
    "source_page": "https://saunacosts.com/items/almost-heaven-vienna-2-person-canopy-barrel-sauna/"
   },
   {
@@ -812,8 +812,8 @@
    "wood_type": "Rustic Red Cedar",
    "exterior_dimensions": "78 x 59 x 75.375 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 6183,
+   "price_high": 6183,
    "source_page": "https://saunacosts.com/items/almost-heaven-watoga-2-4-person-barrel-sauna-kit/"
   },
   {
@@ -843,7 +843,7 @@
    "exterior_dimensions": "81⅞″W x 64³⁄₁₆″D x 80⁵⁄₁₆″H",
    "warranty_years_display": "Limited lifetime",
    "price_low": 5191,
-   "price_high": 5890,
+   "price_high": 5645,
    "source_page": "https://saunacosts.com/items/almost-heaven-worthington-4-6-person-indoor-sauna/"
   },
   {
@@ -857,7 +857,7 @@
    "wood_type": "Aspen Alder Thermo-aspen",
    "exterior_dimensions": "86.61 x 110.24 x 96.06 in",
    "warranty_years_display": null,
-   "price_low": 40980,
+   "price_low": 38990,
    "price_high": 46485,
    "source_page": "https://saunacosts.com/items/auroom-arti/"
   },
@@ -918,7 +918,7 @@
    "exterior_dimensions": "59 x 59 x 80.75 in",
    "warranty_years_display": null,
    "price_low": 7990,
-   "price_high": 9490,
+   "price_high": 9990,
    "source_page": "https://saunacosts.com/items/auroom-cala-glass-cabin-sauna-kit/"
   },
   {
@@ -932,8 +932,8 @@
    "wood_type": "Aspen (Thermo-Aspen option)",
    "exterior_dimensions": "37.4 x 37.4 x 80.7 in",
    "warranty_years_display": null,
-   "price_low": 6990,
-   "price_high": 8190,
+   "price_low": 7190,
+   "price_high": 8690,
    "source_page": "https://saunacosts.com/items/auroom-cala-glass-mini-sauna-kit/"
   },
   {
@@ -1097,8 +1097,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "62.3\" x 90.8\" x 81.5\" (W x D x H) including roof overhang",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 4999,
+   "price_high": 4999,
    "source_page": "https://saunacosts.com/items/backyard-discovery-bennett-outdoor-cabin-sauna-2-4-person/"
   },
   {
@@ -1127,8 +1127,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "80\" x 90.8\" x 81.5\" (W x D x H) including roof overhang",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 4999,
+   "price_high": 4999,
    "source_page": "https://saunacosts.com/items/backyard-discovery-henley-outdoor-cabin-sauna-4-6-person/"
   },
   {
@@ -1157,8 +1157,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "69.5\" x 53.1\" x 78.3\" (W x D x H)",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 3499,
+   "price_high": 3499,
    "source_page": "https://saunacosts.com/items/backyard-discovery-lennon-outdoor-cube-sauna-2-4-person/"
   },
   {
@@ -1202,8 +1202,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "69.5\" x 94\" x 78.3\" (W x D x H)",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 4999,
+   "price_high": 4999,
    "source_page": "https://saunacosts.com/items/backyard-discovery-lennon-outdoor-cube-sauna-with-porch-4-6-person/"
   },
   {
@@ -1262,8 +1262,8 @@
    "wood_type": "Cedar",
    "exterior_dimensions": "76\" x 101.5\" x 80\" (W x D x H)",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 4999,
+   "price_high": 4999,
    "source_page": "https://saunacosts.com/items/backyard-discovery-paxton-outdoor-barrel-sauna-with-porch-4-6-person/"
   },
   {
@@ -1442,7 +1442,7 @@
    "wood_type": "Eastern White Cedar",
    "exterior_dimensions": "97.25\" D x 98.25\" W x 100.75\" H",
    "warranty_years_display": null,
-   "price_low": 7199,
+   "price_low": 7616,
    "price_high": 7800,
    "source_page": "https://saunacosts.com/items/dundalk-leisurecraft-canadian-timber-georgian-cabin-sauna-base-no-porch-changero/"
   },
@@ -1502,7 +1502,7 @@
    "wood_type": "Eastern White Cedar",
    "exterior_dimensions": "79″ (201 cm) D x 86.25″ (219 cm)",
    "warranty_years_display": null,
-   "price_low": 5640,
+   "price_low": 5946,
    "price_high": 6097,
    "source_page": "https://saunacosts.com/items/dundalk-leisurecraft-canadian-timber-harmony-barrel-sauna/"
   },
@@ -1517,7 +1517,7 @@
    "wood_type": "Eastern White Cedar",
    "exterior_dimensions": null,
    "warranty_years_display": null,
-   "price_low": 7031,
+   "price_low": 7361,
    "price_high": 7392,
    "source_page": "https://saunacosts.com/items/dundalk-leisurecraft-canadian-timber-luna-sauna/"
   },
@@ -1562,7 +1562,7 @@
    "wood_type": "Eastern White Cedar",
    "exterior_dimensions": "94.5″ (240 cm) D x 86.25″ (219 cm)",
    "warranty_years_display": null,
-   "price_low": 5885,
+   "price_low": 6127,
    "price_high": 6158,
    "source_page": "https://saunacosts.com/items/dundalk-leisurecraft-canadian-timber-serenity-barrel-sauna/"
   },
@@ -1592,7 +1592,7 @@
    "wood_type": "Eastern White Cedar",
    "exterior_dimensions": "118″ (300 cm) D x 86.25″ (219 cm)",
    "warranty_years_display": null,
-   "price_low": 6177,
+   "price_low": 6483,
    "price_high": 6701,
    "source_page": "https://saunacosts.com/items/dundalk-leisurecraft-canadian-timber-tranquility-barrel-sauna/"
   },
@@ -1832,7 +1832,7 @@
    "wood_type": "Cedar wood construction",
    "exterior_dimensions": "36\" x 28\" x 65\"",
    "warranty_years_display": null,
-   "price_low": 1399,
+   "price_low": 1199,
    "price_high": 1499,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-1-person-compact-ultra-low-emf-far-infrared-sauna-dyn-110/"
   },
@@ -1847,7 +1847,7 @@
    "wood_type": "Cedar wood construction",
    "exterior_dimensions": "32\" x 34\" x 67\"",
    "warranty_years_display": null,
-   "price_low": 1499,
+   "price_low": 1299,
    "price_high": 1599,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-1-person-compact-ultra-low-emf-far-infrared-sauna-dyn-120/"
   },
@@ -1907,7 +1907,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "39\" x 36\" x 73\" (roof overhang: adds 2\" to depth)",
    "warranty_years_display": null,
-   "price_low": 2099,
+   "price_low": 1699,
    "price_high": 2299,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-barcelona-elite-1-2-person-ultra-low-emf-far-ir-sauna-dyn/"
   },
@@ -1967,7 +1967,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "46″ x 41″ x 75″",
    "warranty_years_display": null,
-   "price_low": 3299,
+   "price_low": 2499,
    "price_high": 3399,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-cordoba-2-person-full-spectrum-ir-sauna-dyn-6203-02-fs/"
   },
@@ -1982,7 +1982,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "46″ x 41″ x 75″",
    "warranty_years_display": null,
-   "price_low": 1899,
+   "price_low": 2099,
    "price_high": 2299,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-cordoba-2-person-low-emf-far-infrared-sauna-dyn-6203-01/"
   },
@@ -1997,7 +1997,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "46″ x 41″ x 75″",
    "warranty_years_display": null,
-   "price_low": 2099,
+   "price_low": 2299,
    "price_high": 2499,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-cordoba-2-person-ultra-low-emf-far-ir-sauna-dyn-6203-01-e/"
   },
@@ -2027,7 +2027,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "39″ x 36″ x 75″",
    "warranty_years_display": null,
-   "price_low": 1799.99,
+   "price_low": 1699.99,
    "price_high": 1999,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-gracia-1-2-person-low-emf-far-ir-sauna-dyn-6119-01/"
   },
@@ -2087,7 +2087,7 @@
    "wood_type": "Natural Canadian Reforested Hemlock wood construction",
    "exterior_dimensions": "48\" x 42\" x 75\"",
    "warranty_years_display": null,
-   "price_low": 3699,
+   "price_low": 2499,
    "price_high": 3799,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-llumeneres-2-person-full-spectrum-nero-zero-emf-far-ir-sa/"
   },
@@ -2117,7 +2117,7 @@
    "wood_type": "Natural Canadian Reforested Hemlock wood construction",
    "exterior_dimensions": "48\" x 42\" x 75\"",
    "warranty_years_display": null,
-   "price_low": 2499.99,
+   "price_low": 1999.99,
    "price_high": 3399,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-lucca-2-person-ultra-low-emf-far-ir-sauna-dyn-6215-05-eli/"
   },
@@ -2192,7 +2192,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "39″ x 36″ x 73″",
    "warranty_years_display": null,
-   "price_low": 2199,
+   "price_low": 2099,
    "price_high": 2699,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-martin-1-2-person-full-spectrum-near-zero-emf-far-ir-saun/"
   },
@@ -2222,7 +2222,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "47\" x 42\" x 75\" (roof overhang: adds 2\" to depth)",
    "warranty_years_display": null,
-   "price_low": 2099,
+   "price_low": 1899,
    "price_high": 2299,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-san-marino-2-person-low-emf-far-infrared-sauna-dyn-6206-0/"
   },
@@ -2237,7 +2237,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "47\" x 42\" x 75\" (roof overhang: adds 2\" to depth)",
    "warranty_years_display": null,
-   "price_low": 1999,
+   "price_low": 2299,
    "price_high": 2499,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-san-marino-elite-2-person-ultra-low-emf-far-ir-sauna-dyn-/"
   },
@@ -2297,7 +2297,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "39″ x 36″ x 73″",
    "warranty_years_display": null,
-   "price_low": 2299,
+   "price_low": 1999,
    "price_high": 2699,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-santorini-1-2-person-full-spectrum-near-zero-emf-far-ir-s/"
   },
@@ -2312,7 +2312,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "46″ x 40″ x 75″",
    "warranty_years_display": null,
-   "price_low": 2399,
+   "price_low": 3299,
    "price_high": 3399,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-serena-2-person-full-spectrum-infrared-sauna-dyn-6229-03-/"
   },
@@ -2507,7 +2507,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "47\" x 42\" x 75\" (roof overhang: adds 2\" to depth)",
    "warranty_years_display": null,
-   "price_low": 2299,
+   "price_low": 2099,
    "price_high": 2299,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-versailles-2-person-ultra-low-emf-far-ir-sauna-dyn-6202-0/"
   },
@@ -2522,7 +2522,7 @@
    "wood_type": null,
    "exterior_dimensions": "71\" x 42\" x 75\"",
    "warranty_years_display": null,
-   "price_low": 4299,
+   "price_low": 2899,
    "price_high": 4399,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-vila-grande-4-person-full-spectrum-nero-zero-emf-far-ir-s/"
   },
@@ -2552,7 +2552,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "48\" x 41\" x 75\" (roof overhang: adds 4.4\" to depth)",
    "warranty_years_display": null,
-   "price_low": 2499.99,
+   "price_low": 2899,
    "price_high": 2999,
    "source_page": "https://saunacosts.com/items/dynamic-saunas-dynamic-vittoria-2-person-ultra-low-emf-far-ir-sauna-dyn-6220-01-/"
   },
@@ -2867,7 +2867,7 @@
    "wood_type": "Canadian Hemlock",
    "exterior_dimensions": "66 x 60 x 87 in",
    "warranty_years_display": null,
-   "price_low": 7444,
+   "price_low": 7999,
    "price_high": 8099,
    "source_page": "https://saunacosts.com/items/golden-designs-carinthia-3-person-hybrid-flat-roof-sauna-gdi-8023-01/"
   },
@@ -2942,7 +2942,7 @@
    "wood_type": "Canadian Hemlock",
    "exterior_dimensions": "81 x 60 x 87 in",
    "warranty_years_display": null,
-   "price_low": 8929,
+   "price_low": 8999,
    "price_high": 9099,
    "source_page": "https://saunacosts.com/items/golden-designs-gargellen-5-person-hybrid-flat-roof-sauna-gdi-8025-01/"
   },
@@ -2958,7 +2958,7 @@
    "exterior_dimensions": "98.9 x 72.6 x 97.4 in",
    "warranty_years_display": null,
    "price_low": 7999,
-   "price_high": 8319,
+   "price_high": 8099,
    "source_page": "https://saunacosts.com/items/golden-designs-gargellen-5-person-hybrid-puretech-full-spectrum-ir-or-traditiona/"
   },
   {
@@ -3032,7 +3032,7 @@
    "wood_type": null,
    "exterior_dimensions": "73 x 88 x 97 in",
    "warranty_years_display": null,
-   "price_low": 18999,
+   "price_low": 19099,
    "price_high": 19099,
    "source_page": "https://saunacosts.com/items/golden-designs-kaskinen-6-person-pacific-cedar-barn-hybrid-puretech-full-spectru/"
   },
@@ -3077,7 +3077,7 @@
    "wood_type": null,
    "exterior_dimensions": "72.44 x 71.73 x 86.15 in",
    "warranty_years_display": null,
-   "price_low": 16999.99,
+   "price_low": 14999.99,
    "price_high": 19099,
    "source_page": "https://saunacosts.com/items/golden-designs-loviisa-3-person-2-tone-barn-hybrid-puretech-full-spectrum-ir-or-/"
   },
@@ -3407,8 +3407,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "35.5 x 35.5 x 75 in",
    "warranty_years_display": null,
-   "price_low": 999,
-   "price_high": 999,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/jnh-lifestyles-joyous-1-person-far-infrared-sauna-low-emf/"
   },
   {
@@ -3422,8 +3422,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "47.3 x 39.5 x 75 in",
    "warranty_years_display": null,
-   "price_low": 2299.99,
-   "price_high": 2499,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/jnh-lifestyles-joyous-2-person-far-infrared-sauna-low-emf/"
   },
   {
@@ -3437,8 +3437,8 @@
    "wood_type": null,
    "exterior_dimensions": "47.31 x 41.7 x 75 in",
    "warranty_years_display": null,
-   "price_low": 2999,
-   "price_high": 2999,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/jnh-lifestyles-proseries-200-high-heat-170f-2-person-full-body-360-indoor-patio-/"
   },
   {
@@ -3978,7 +3978,7 @@
    "exterior_dimensions": "39\" x 36\" x 75\"",
    "warranty_years_display": null,
    "price_low": 2299,
-   "price_high": 2499,
+   "price_high": 2299,
    "source_page": "https://saunacosts.com/items/maxxus-s-line-1-person-low-emf-far-ir-sauna-mx-s106-01/"
   },
   {
@@ -4023,7 +4023,7 @@
    "exterior_dimensions": "48\" x 42\" x 75\"",
    "warranty_years_display": null,
    "price_low": 2899,
-   "price_high": 3299,
+   "price_high": 2999,
    "source_page": "https://saunacosts.com/items/maxxus-s-line-2-person-low-emf-far-ir-sauna-mx-s206-01/"
   },
   {
@@ -4082,7 +4082,7 @@
    "wood_type": "Canadian Hemlock",
    "exterior_dimensions": "48 x 42 x 75 in",
    "warranty_years_display": null,
-   "price_low": 2299,
+   "price_low": 1999,
    "price_high": 2399,
    "source_page": "https://saunacosts.com/items/maxxus-seattle-2-person-low-emf-far-ir-sauna-mx-j206-01/"
   },
@@ -4097,7 +4097,7 @@
    "wood_type": "Natural Reforested Canadian Hemlock wood construction",
    "exterior_dimensions": "48\" x 42\" x 75\"",
    "warranty_years_display": null,
-   "price_low": 2699,
+   "price_low": 2299,
    "price_high": 2799,
    "source_page": "https://saunacosts.com/items/maxxus-seattle-2-person-near-zero-emf-far-ir-sauna-mx-j206-01-zf/"
   },
@@ -4157,8 +4157,8 @@
    "wood_type": "Local Western Red Cedar 1.5 inches thick",
    "exterior_dimensions": "6'7\" × 9'10\", height 6'10\"",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 8860,
+   "price_high": 8860,
    "source_page": "https://saunacosts.com/items/nootka-saunas-10ft-barrel-sauna/"
   },
   {
@@ -4172,8 +4172,8 @@
    "wood_type": "Local Western Red Cedar 1.5 inches thick",
    "exterior_dimensions": "6'7\" × 7'10\", height 6'10\"",
    "warranty_years_display": null,
-   "price_low": 9034,
-   "price_high": 9034,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/nootka-saunas-8ft-barrel-sauna/"
   },
   {
@@ -4352,8 +4352,8 @@
    "wood_type": "Canadian Hemlock (interior), aluminum (exterior)",
    "exterior_dimensions": "59\" W x 59\" D x 83\" H",
    "warranty_years_display": null,
-   "price_low": 15450,
-   "price_high": 15450,
+   "price_low": 14950,
+   "price_high": 14950,
    "source_page": "https://saunacosts.com/items/peak-saunas-kilimanjaro-5-person-outdoor-full-spectrum-infrared-sauna/"
   },
   {
@@ -4457,8 +4457,8 @@
    "wood_type": "Canadian Thermowood",
    "exterior_dimensions": "92.5 x 72.75 x 76.5 in",
    "warranty_years_display": null,
-   "price_low": 5999,
-   "price_high": 5999,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-barrel-outdoor-sauna-w-porch-6-person/"
   },
   {
@@ -4472,8 +4472,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "78 x 67 x 92.5 in",
    "warranty_years_display": null,
-   "price_low": 5799,
-   "price_high": 5799,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-cabin-outdoor-sauna-4-person/"
   },
   {
@@ -4517,8 +4517,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "83.5 x 66.25 x 82.5 in",
    "warranty_years_display": null,
-   "price_low": 6899,
-   "price_high": 6899,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-cove-outdoor-sauna-3-person/"
   },
   {
@@ -4532,8 +4532,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "83.5 x 66.25 x 81.75 in",
    "warranty_years_display": null,
-   "price_low": 11799,
-   "price_high": 11799,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-cove-outdoor-sauna-x-alaskan-all-in-one-cold-plunge/"
   },
   {
@@ -4547,8 +4547,8 @@
    "wood_type": "Heat-treated hemlock",
    "exterior_dimensions": "66.25 x 83.5 x 81.75 in",
    "warranty_years_display": null,
-   "price_low": 12499,
-   "price_high": 12499,
+   "price_low": 11899,
+   "price_high": 11899,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-cove-outdoor-sauna-x-denali-cold-plunge/"
   },
   {
@@ -4592,8 +4592,8 @@
    "wood_type": "Canadian Thermowood",
    "exterior_dimensions": "50.75 x 62.75 x 82.75 in",
    "warranty_years_display": null,
-   "price_low": 11699,
-   "price_high": 11699,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-duo-outdoor-sauna-x-denali-cold-plunge/"
   },
   {
@@ -4802,8 +4802,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "69.5 x 82 x 82.75 in",
    "warranty_years_display": null,
-   "price_low": 7499,
-   "price_high": 7499,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-summit-outdoor-sauna-6-person/"
   },
   {
@@ -4832,8 +4832,8 @@
    "wood_type": "Hemlock",
    "exterior_dimensions": "71 x 72.75 x 76.5 in",
    "warranty_years_display": null,
-   "price_low": 11999,
-   "price_high": 11999,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://saunacosts.com/items/redwood-outdoors-vista-outdoor-sauna-x-alaskan-all-in-one-cold-plunge/"
   },
   {
@@ -4847,8 +4847,8 @@
    "wood_type": "None (fabric)",
    "exterior_dimensions": "32 x 32 x 46 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 2400,
+   "price_high": 2400,
    "source_page": "https://saunacosts.com/items/relax-saunas-black-pro-sauna/"
   },
   {
@@ -4862,8 +4862,8 @@
    "wood_type": "None",
    "exterior_dimensions": "65 x 26 x 19 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 1800,
+   "price_high": 1800,
    "source_page": "https://saunacosts.com/items/relax-saunas-flex-lie-down-sauna/"
   },
   {
@@ -4877,8 +4877,8 @@
    "wood_type": "None (fabric)",
    "exterior_dimensions": "32 x 33 x 46 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 1800,
+   "price_high": 1800,
    "source_page": "https://saunacosts.com/items/relax-saunas-silver-elite-sauna/"
   },
   {
@@ -5222,8 +5222,8 @@
    "wood_type": "Canadian Hemlock",
    "exterior_dimensions": "51.5 x 47.2 x 76.7 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 9999,
-   "price_high": 9999,
+   "price_low": 9799,
+   "price_high": 9799,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-eclipse-2-person-red-light-infrared-sauna/"
   },
   {
@@ -5237,8 +5237,8 @@
    "wood_type": "Canadian Hemlock",
    "exterior_dimensions": "94.4 x 55.1 x 76.7 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 12999,
-   "price_high": 12999,
+   "price_low": 12799,
+   "price_high": 12799,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-eclipse-4-person-red-light-infrared-sauna/"
   },
   {
@@ -5253,7 +5253,7 @@
    "exterior_dimensions": "57 x 51.5 x 82.7 in",
    "warranty_years_display": "Limited lifetime",
    "price_low": 10599,
-   "price_high": 10999,
+   "price_high": 10799,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-luminar-outdoor-2-person-full-spectrum-infrared-sauna/"
   },
   {
@@ -5267,7 +5267,7 @@
    "wood_type": "cedar interior / aluminum exterior",
    "exterior_dimensions": "82.25 x 51.75 x 84 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 13899,
+   "price_low": 13699,
    "price_high": 13999,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-luminar-outdoor-5-person-full-spectrum-infrared-sauna/"
   },
@@ -5282,8 +5282,8 @@
    "wood_type": "Canadian cedar",
    "exterior_dimensions": "64.9 x 57.1 x 82.7 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 11999,
-   "price_high": 11999,
+   "price_low": 11799,
+   "price_high": 11799,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-nova-indoor-3-person-traditional-sauna/"
   },
   {
@@ -5297,8 +5297,8 @@
    "wood_type": "Canadian cedar",
    "exterior_dimensions": "78.7 x 68.9 x 82.7 in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 15799,
-   "price_high": 15799,
+   "price_low": 15599,
+   "price_high": 15599,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-nova-indoor-6-person-traditional-sauna/"
   },
   {
@@ -5312,8 +5312,8 @@
    "wood_type": "Thermory pine",
    "exterior_dimensions": "90.1 x 90.1 x 94.5 in",
    "warranty_years_display": null,
-   "price_low": 45399,
-   "price_high": 45399,
+   "price_low": 51099,
+   "price_high": 51099,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-solaris-traditional-sauna-medium/"
   },
   {
@@ -5327,8 +5327,8 @@
    "wood_type": "Thermory pine",
    "exterior_dimensions": "90.1 x 68.9 x 94.5 in",
    "warranty_years_display": null,
-   "price_low": 36399,
-   "price_high": 36399,
+   "price_low": 45799,
+   "price_high": 45799,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-solaris-traditional-sauna-small/"
   },
   {
@@ -5432,8 +5432,8 @@
    "wood_type": "Canadian Hemlock",
    "exterior_dimensions": "40.1 diameter x 77.5 height in",
    "warranty_years_display": "Limited lifetime",
-   "price_low": 6599,
-   "price_high": 6599,
+   "price_low": 6499,
+   "price_high": 6499,
    "source_page": "https://saunacosts.com/items/sun-home-saunas-sun-home-pod-1-person-red-light-infrared-sauna/"
   },
   {
@@ -5447,8 +5447,8 @@
    "wood_type": "Basswood or Eucalyptus",
    "exterior_dimensions": "50.9 x 45.9 x 77.7 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 5799,
+   "price_high": 5799,
    "source_page": "https://saunacosts.com/items/sunlighten-amplify-ii-2-person-full-spectrum-sauna/"
   },
   {
@@ -5462,8 +5462,8 @@
    "wood_type": "Basswood or Eucalyptus",
    "exterior_dimensions": "62.3 x 45.9 x 77.7 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 6799,
+   "price_high": 6799,
    "source_page": "https://saunacosts.com/items/sunlighten-amplify-iii-3-person-full-spectrum-sauna/"
   },
   {
@@ -5477,8 +5477,8 @@
    "wood_type": "Eucalyptus",
    "exterior_dimensions": "80.4 x 56.2 x 77.7 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 8999,
+   "price_high": 8999,
    "source_page": "https://saunacosts.com/items/sunlighten-amplify-iv-4-person-full-spectrum-sauna/"
   },
   {
@@ -5612,8 +5612,8 @@
    "wood_type": "Eucalyptus",
    "exterior_dimensions": "37.8 x 39.8 x 77.7 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 4999,
+   "price_high": 4999,
    "source_page": "https://saunacosts.com/items/sunlighten-signature-i-1-person-far-infrared-sauna/"
   },
   {
@@ -5627,8 +5627,8 @@
    "wood_type": "Eucalyptus",
    "exterior_dimensions": "50.9 x 45.9 x 77.7 in",
    "warranty_years_display": null,
-   "price_low": null,
-   "price_high": null,
+   "price_low": 5499,
+   "price_high": 5499,
    "source_page": "https://saunacosts.com/items/sunlighten-signature-ii-2-person-far-infrared-sauna/"
   },
   {
@@ -5717,8 +5717,8 @@
    "wood_type": null,
    "exterior_dimensions": "65 x 65 x 75 in",
    "warranty_years_display": null,
-   "price_low": 2489,
-   "price_high": 2998,
+   "price_low": 4183,
+   "price_high": 4896,
    "source_page": "https://saunacosts.com/items/sunray-bristol-bay-4-person-indoor-infrared-corner-sauna/"
   },
   {
@@ -5837,8 +5837,8 @@
    "wood_type": "Natural Canadian Hemlock",
    "exterior_dimensions": "48 x 45 x 75 in",
    "warranty_years_display": null,
-   "price_low": 1649,
-   "price_high": 1998,
+   "price_low": 2469,
+   "price_high": 2698,
    "source_page": "https://saunacosts.com/items/sunray-evansport-2-person-indoor-infrared-sauna/"
   },
   {
@@ -5972,8 +5972,8 @@
    "wood_type": null,
    "exterior_dimensions": "72 x 54 x 76 in",
    "warranty_years_display": null,
-   "price_low": 2898,
-   "price_high": 4298,
+   "price_low": 4298,
+   "price_high": 4896,
    "source_page": "https://saunacosts.com/items/sunray-roslyn-4-person-indoor-infrared-sauna/"
   },
   {
@@ -6093,7 +6093,7 @@
    "exterior_dimensions": "63 x 69 x 79 in",
    "warranty_years_display": null,
    "price_low": 3896,
-   "price_high": 4298,
+   "price_high": 4350.99,
    "source_page": "https://saunacosts.com/items/sunray-tiburon-4-person-indoor-traditional-sauna/"
   },
   {
@@ -6153,7 +6153,7 @@
    "exterior_dimensions": "91 x 59 x 64 in",
    "warranty_years_display": null,
    "price_low": 8638,
-   "price_high": 8745,
+   "price_high": 9695,
    "source_page": "https://saunacosts.com/items/sweat-kingdom-the-summit-2-person-outdoor-cabin-sauna/"
   },
   {
@@ -6168,7 +6168,7 @@
    "exterior_dimensions": "91 x 59 x 80 in",
    "warranty_years_display": null,
    "price_low": 10031,
-   "price_high": 10245,
+   "price_high": 11195,
    "source_page": "https://saunacosts.com/items/sweat-kingdom-the-summit-4-person-outdoor-cabin-sauna/"
   },
   {
@@ -6183,7 +6183,7 @@
    "exterior_dimensions": "91 x 83 x 80 in",
    "warranty_years_display": null,
    "price_low": 11462,
-   "price_high": 11745,
+   "price_high": 12695,
    "source_page": "https://saunacosts.com/items/sweat-kingdom-the-summit-6-person-outdoor-cabin-sauna/"
   },
   {
@@ -6198,7 +6198,7 @@
    "exterior_dimensions": null,
    "warranty_years_display": null,
    "price_low": 7145,
-   "price_high": 7445,
+   "price_high": 7395,
    "source_page": "https://saunacosts.com/items/sweat-kingdom-the-sweat-cabin-4-person/"
   },
   {
@@ -6243,7 +6243,7 @@
    "exterior_dimensions": null,
    "warranty_years_display": null,
    "price_low": 5345,
-   "price_high": 6045,
+   "price_high": 5995,
    "source_page": "https://saunacosts.com/items/sweat-kingdom-the-sweat-pod-2-4-person/"
   },
   {

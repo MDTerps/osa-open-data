@@ -3,8 +3,8 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EV Charger Index, https://evchargerindex.com/",
- "prices_verified": "2026-11-02",
- "generated": "2026-11-02",
+ "prices_verified": "2026-12-02",
+ "generated": "2026-12-02",
  "rows": [
   {
    "brand": "ABB",
@@ -105,6 +105,66 @@
    "price_low": null,
    "price_high": null,
    "source_page": "https://evchargerindex.com/items/aixine-ua-us-ac/"
+  },
+  {
+   "brand": "Ampaway",
+   "name": "Ampaway AWM-JO02/48AC/01C/XX/RF/WF",
+   "model_number": "AWM-JO02/48AC/01C/XX/RF/WF",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 11.52,
+   "output_current_a": 48,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/ampaway-awm-jo02-48ac-01c-xx-rf-wf/"
+  },
+  {
+   "brand": "Ampaway",
+   "name": "Ampaway AWM-JO02/48AC/01C/XX/RF/WF/4G",
+   "model_number": "AWM-JO02/48AC/01C/XX/RF/WF/4G",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 11.52,
+   "output_current_a": 48,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/ampaway-awm-jo02-48ac-01c-xx-rf-wf-4g/"
+  },
+  {
+   "brand": "Ampaway",
+   "name": "Ampaway AWM-JO05/2x48AC/01C/XX/RF/WF",
+   "model_number": "AWM-JO05/2*48AC/01C/XX/RF/WF",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 23.04,
+   "output_current_a": 96,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/ampaway-awm-jo05-2-48ac-01c-xx-rf-wf/"
   },
   {
    "brand": "AMPROAD",
@@ -262,8 +322,8 @@
    "safety_listing": "CSA certified",
    "enclosure": "NEMA 4X",
    "warranty": "3 years",
-   "price_low": 439,
-   "price_high": 439,
+   "price_low": 424,
+   "price_high": 424,
    "source_page": "https://evchargerindex.com/items/autel-maxi-us-ac-lw10-n14/"
   },
   {
@@ -282,8 +342,8 @@
    "safety_listing": null,
    "enclosure": "NEMA 4X",
    "warranty": "3 years",
-   "price_low": 479,
-   "price_high": 479,
+   "price_low": 439,
+   "price_high": 439,
    "source_page": "https://evchargerindex.com/items/autel-maxi-us-ac-lw12/"
   },
   {
@@ -302,9 +362,29 @@
    "safety_listing": null,
    "enclosure": null,
    "warranty": "5 years",
-   "price_low": 459,
-   "price_high": 459,
+   "price_low": 399,
+   "price_high": 399,
    "source_page": "https://evchargerindex.com/items/autel-maxi-us-ac-single-charger-12kw/"
+  },
+  {
+   "brand": "AUTEL",
+   "name": "AUTEL Maxi UW19C102",
+   "model_number": "Maxi UW19C102",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 19.2,
+   "output_current_a": 80,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/autel-maxi-uw19c102/"
   },
   {
    "brand": "AUTEL",
@@ -322,8 +402,8 @@
    "safety_listing": "ETL Listed",
    "enclosure": null,
    "warranty": "5 years (1 year on display and cable)",
-   "price_low": 1013.2,
-   "price_high": 1013.2,
+   "price_low": 989,
+   "price_high": 989,
    "source_page": "https://evchargerindex.com/items/autel-maxicharger-80a-residential/"
   },
   {
@@ -342,7 +422,7 @@
    "safety_listing": null,
    "enclosure": "NEMA 4",
    "warranty": "3 years",
-   "price_low": 559,
+   "price_low": 551.19,
    "price_high": 559,
    "source_page": "https://evchargerindex.com/items/autel-maxicharger-ac-elite-home-40a/"
   },
@@ -362,8 +442,8 @@
    "safety_listing": "CSA certified",
    "enclosure": "NEMA 4X",
    "warranty": "3 years",
-   "price_low": 499,
-   "price_high": 499,
+   "price_low": 479,
+   "price_high": 479,
    "source_page": "https://evchargerindex.com/items/autel-maxicharger-ac-elite-home-50a/"
   },
   {
@@ -422,8 +502,8 @@
    "safety_listing": null,
    "enclosure": null,
    "warranty": "2 years",
-   "price_low": 576,
-   "price_high": 576,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/bmw-61905a1e1b3/"
   },
   {
@@ -442,8 +522,8 @@
    "safety_listing": "UL Listed",
    "enclosure": null,
    "warranty": "2 years",
-   "price_low": 912,
-   "price_high": 912,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/bmw-61905b30091/"
   },
   {
@@ -523,7 +603,7 @@
    "enclosure": "IP65",
    "warranty": null,
    "price_low": 385.95,
-   "price_high": 525.59,
+   "price_high": 475.2,
    "source_page": "https://evchargerindex.com/items/breezev-evc-l2-s48-18/"
   },
   {
@@ -542,8 +622,8 @@
    "safety_listing": "UL Listed",
    "enclosure": "NEMA 3R",
    "warranty": "3 years",
-   "price_low": 549,
-   "price_high": 549,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/chargepoint-cph50-cph50-l18-cpf50-l23-cpf50-l18-pedmnt-dual-cpf50-l18-cmk6-pedmn/"
   },
   {
@@ -565,6 +645,26 @@
    "price_low": null,
    "price_high": null,
    "source_page": "https://evchargerindex.com/items/danlaw-ev-114a/"
+  },
+  {
+   "brand": "Delta",
+   "name": "Delta EVAW-UA113WAA2",
+   "model_number": "EVAW-UA113WAA2",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 11.52,
+   "output_current_a": 48,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/delta-evaw-ua113waa2/"
   },
   {
    "brand": "Battery Tender",
@@ -622,8 +722,8 @@
    "safety_listing": "CSA certified",
    "enclosure": "NEMA 4X (IP66)",
    "warranty": "3 years",
-   "price_low": 329.97,
-   "price_high": 329.97,
+   "price_low": 249.99,
+   "price_high": 249.99,
    "source_page": "https://evchargerindex.com/items/dewalt-dxpaev016/"
   },
   {
@@ -642,8 +742,8 @@
    "safety_listing": "CSA certified",
    "enclosure": "NEMA 4X (IP66)",
    "warranty": "3 years",
-   "price_low": 499.97,
-   "price_high": 499.97,
+   "price_low": 419.99,
+   "price_high": 419.99,
    "source_page": "https://evchargerindex.com/items/dewalt-dxpaev040/"
   },
   {
@@ -662,8 +762,8 @@
    "safety_listing": "CSA certified",
    "enclosure": "NEMA 4X (IP66)",
    "warranty": "3 years",
-   "price_low": 499.97,
-   "price_high": 499.97,
+   "price_low": 419.99,
+   "price_high": 419.99,
    "source_page": "https://evchargerindex.com/items/dewalt-dxpaev048/"
   },
   {
@@ -722,8 +822,8 @@
    "safety_listing": "Certified to UL 2594",
    "enclosure": "NEMA 4",
    "warranty": "3 years",
-   "price_low": 699,
-   "price_high": 699,
+   "price_low": 549,
+   "price_high": 549,
    "source_page": "https://evchargerindex.com/items/ecoflow-ef-evac-9k6-diy/"
   },
   {
@@ -822,8 +922,8 @@
    "safety_listing": "ETL certified",
    "enclosure": "NEMA 4",
    "warranty": "5 years",
-   "price_low": 916,
-   "price_high": 916,
+   "price_low": 1024,
+   "price_high": 1024,
    "source_page": "https://evchargerindex.com/items/enphase-hcs-40r/"
   },
   {
@@ -842,8 +942,8 @@
    "safety_listing": "ETL certified",
    "enclosure": "NEMA 4",
    "warranty": "5 years",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 1044,
+   "price_high": 1044,
    "source_page": "https://evchargerindex.com/items/enphase-hcs-50r/"
   },
   {
@@ -862,8 +962,8 @@
    "safety_listing": "ETL certified",
    "enclosure": "NEMA 4",
    "warranty": "5 years",
-   "price_low": 1374,
-   "price_high": 1374,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/enphase-hcs-60r/"
   },
   {
@@ -1262,8 +1362,8 @@
    "safety_listing": "ETL Listed",
    "enclosure": "Type 4",
    "warranty": "1 year",
-   "price_low": 249.95,
-   "price_high": 249.95,
+   "price_low": 219.95,
+   "price_high": 219.95,
    "source_page": "https://evchargerindex.com/items/evdance-ev-100-0146/"
   },
   {
@@ -1447,6 +1547,26 @@
    "source_page": "https://evchargerindex.com/items/eviqo-evipower/"
   },
   {
+   "brand": "EVwallbox",
+   "name": "EVwallbox FU-AM3-32",
+   "model_number": "FU-AM3-32",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 12,
+   "output_current_a": 50,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/evwallbox-fu-am3-32/"
+  },
+  {
    "brand": "FLO",
    "name": "FLO CoRe+ Max",
    "model_number": "CoRe+ Max",
@@ -1622,8 +1742,8 @@
    "safety_listing": "UL Listed",
    "enclosure": "NEMA 4",
    "warranty": "3 years",
-   "price_low": 649,
-   "price_high": 649,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/free2move-charge-emc2-a/"
   },
   {
@@ -1702,8 +1822,8 @@
    "safety_listing": "UL certified",
    "enclosure": "NEMA 4X",
    "warranty": "3 years",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 899,
+   "price_high": 899,
    "source_page": "https://evchargerindex.com/items/gm-eiaw-u11kssu7e01/"
   },
   {
@@ -1762,7 +1882,7 @@
    "safety_listing": "UL Listed",
    "enclosure": null,
    "warranty": "3 years",
-   "price_low": 349.99,
+   "price_low": 299.99,
    "price_high": 349.99,
    "source_page": "https://evchargerindex.com/items/grizzl-e-classic-connect/"
   },
@@ -1842,7 +1962,7 @@
    "safety_listing": "UL Listed",
    "enclosure": "NEMA 4",
    "warranty": "3 years",
-   "price_low": 479.99,
+   "price_low": 349.99,
    "price_high": 479.99,
    "source_page": "https://evchargerindex.com/items/grizzl-e-grs-077-w-hw-25j48-a-gb/"
   },
@@ -1962,7 +2082,7 @@
    "safety_listing": "ETL certified",
    "enclosure": "NEMA 4",
    "warranty": "3 years",
-   "price_low": 339.99,
+   "price_low": 399.99,
    "price_high": 399.99,
    "source_page": "https://evchargerindex.com/items/iyilo-iyilo-ra48/"
   },
@@ -2022,9 +2142,29 @@
    "safety_listing": "UL Listed",
    "enclosure": "IP65",
    "warranty": "2 years",
-   "price_low": 459,
-   "price_high": 459,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/khons-khons-wb-ul-32-1/"
+  },
+  {
+   "brand": "KWEV",
+   "name": "KWEV KW11D2",
+   "model_number": "KW11D2",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 23.04,
+   "output_current_a": 96,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/kwev-kw11d2/"
   },
   {
    "brand": "Lectron",
@@ -2222,8 +2362,8 @@
    "safety_listing": "Certified to UL 2594 and UL 2231",
    "enclosure": null,
    "warranty": "2 years",
-   "price_low": 319.99,
-   "price_high": 319.99,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/lectron-lechgl1-2nacs-8-40aus/"
   },
   {
@@ -2362,8 +2502,8 @@
    "safety_listing": "Certified to UL 2594 and UL 2231",
    "enclosure": "IP67",
    "warranty": "2 years",
-   "price_low": 309.99,
-   "price_high": 309.99,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/lectron-lechgtsl-12a-40ablkus/"
   },
   {
@@ -2422,7 +2562,7 @@
    "safety_listing": "cETLus Listed",
    "enclosure": "NEMA 3R",
    "warranty": "1 year",
-   "price_low": 463.04,
+   "price_low": 475,
    "price_high": 475,
    "source_page": "https://evchargerindex.com/items/legrand-l2evse40acp1450/"
   },
@@ -2442,8 +2582,8 @@
    "safety_listing": "cETLus Listed",
    "enclosure": null,
    "warranty": "1 year",
-   "price_low": 702.9,
-   "price_high": 702.9,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/legrand-l2evse48ac/"
   },
   {
@@ -2482,7 +2622,7 @@
    "safety_listing": null,
    "enclosure": "NEMA 3R",
    "warranty": "2 years",
-   "price_low": 649,
+   "price_low": 869.01,
    "price_high": 869.01,
    "source_page": "https://evchargerindex.com/items/leviton-ev320/"
   },
@@ -2522,7 +2662,7 @@
    "safety_listing": "UL certified",
    "enclosure": "NEMA 3R",
    "warranty": "2 years",
-   "price_low": 499.85,
+   "price_low": 399.99,
    "price_high": 743.81,
    "source_page": "https://evchargerindex.com/items/leviton-ev40p/"
   },
@@ -2542,7 +2682,7 @@
    "safety_listing": null,
    "enclosure": "NEMA 3R",
    "warranty": "2 years",
-   "price_low": 935.96,
+   "price_low": 749.97,
    "price_high": 935.96,
    "source_page": "https://evchargerindex.com/items/leviton-ev480/"
   },
@@ -2582,7 +2722,7 @@
    "safety_listing": "UL certified",
    "enclosure": "NEMA 3R",
    "warranty": "2 years",
-   "price_low": 1919.99,
+   "price_low": 2277.35,
    "price_high": 2277.35,
    "source_page": "https://evchargerindex.com/items/leviton-ev48s/"
   },
@@ -2622,8 +2762,8 @@
    "safety_listing": "UL certified",
    "enclosure": "NEMA 3R",
    "warranty": "2 years",
-   "price_low": 4708.15,
-   "price_high": 4708.15,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/leviton-ev48s-dp/"
   },
   {
@@ -2662,7 +2802,7 @@
    "safety_listing": null,
    "enclosure": "NEMA 3R",
    "warranty": "2 years",
-   "price_low": 2411.76,
+   "price_low": 1850.99,
    "price_high": 2411.76,
    "source_page": "https://evchargerindex.com/items/leviton-ev800/"
   },
@@ -2822,8 +2962,8 @@
    "safety_listing": null,
    "enclosure": "IP66",
    "warranty": "2 years",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 299.99,
+   "price_high": 299.99,
    "source_page": "https://evchargerindex.com/items/msi-bt-012us/"
   },
   {
@@ -2862,8 +3002,8 @@
    "safety_listing": "UL Listed",
    "enclosure": "IP55",
    "warranty": "5 years",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 549.99,
+   "price_high": 549.99,
    "source_page": "https://evchargerindex.com/items/msi-ev-life-plus/"
   },
   {
@@ -2882,8 +3022,8 @@
    "safety_listing": "UL Listed",
    "enclosure": "IP55",
    "warranty": "5 years",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 649.99,
+   "price_high": 649.99,
    "source_page": "https://evchargerindex.com/items/msi-ev-premium/"
   },
   {
@@ -3502,7 +3642,7 @@
    "safety_listing": "ETL Listed",
    "enclosure": "NEMA 4 (IP65)",
    "warranty": "3 years",
-   "price_low": 513,
+   "price_low": 555,
    "price_high": 555,
    "source_page": "https://evchargerindex.com/items/rab-evc32/"
   },
@@ -3522,8 +3662,8 @@
    "safety_listing": "ETL Listed",
    "enclosure": "NEMA 4 (IP65)",
    "warranty": "3 years",
-   "price_low": 570,
-   "price_high": 616,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/rab-evc40/"
   },
   {
@@ -3562,8 +3702,8 @@
    "safety_listing": "UL Listed",
    "enclosure": "NEMA 4 (IP65)",
    "warranty": "3 years",
-   "price_low": 2215,
-   "price_high": 2215,
+   "price_low": null,
+   "price_high": null,
    "source_page": "https://evchargerindex.com/items/rab-evc48/"
   },
   {
@@ -3583,7 +3723,7 @@
    "enclosure": "NEMA 4 (IP56)",
    "warranty": "3 years",
    "price_low": 1103.26,
-   "price_high": 1137.2,
+   "price_high": 1103.26,
    "source_page": "https://evchargerindex.com/items/rab-evc48-lcb/"
   },
   {
@@ -3682,8 +3822,8 @@
    "safety_listing": null,
    "enclosure": "NEMA 4",
    "warranty": "2 years",
-   "price_low": null,
-   "price_high": null,
+   "price_low": 696.2,
+   "price_high": 696.2,
    "source_page": "https://evchargerindex.com/items/schneider-electric-evrba48anamj1772/"
   },
   {
@@ -4348,6 +4488,26 @@
   },
   {
    "brand": "Tellus Power",
+   "name": "Tellus Power TP-EVVA-80A",
+   "model_number": "TP-EVVA-80A",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 19.2,
+   "output_current_a": 80,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/tellus-power-tp-evva-80a/"
+  },
+  {
+   "brand": "Tellus Power",
    "name": "Tellus Power TP-EVVA-NUL80ASS",
    "model_number": "TP-EVVA-NUL80ASS",
    "product_type": "Level 2",
@@ -4377,13 +4537,13 @@
    "input_voltage_v": 240,
    "connector": "NACS",
    "plug": "Hardwired",
-   "cable_length_ft": 22,
+   "cable_length_ft": 24,
    "es_certified": true,
    "safety_listing": "Certified to UL 2594 and UL 2231",
    "enclosure": "NEMA 3R (IP55)",
    "warranty": "4 years",
-   "price_low": 585,
-   "price_high": 950.99,
+   "price_low": 635,
+   "price_high": 635,
    "source_page": "https://evchargerindex.com/items/tesla-1457768/"
   },
   {
@@ -4557,13 +4717,13 @@
    "input_voltage_v": 240,
    "connector": "NACS + J1772",
    "plug": null,
-   "cable_length_ft": 22,
+   "cable_length_ft": 24,
    "es_certified": true,
    "safety_listing": "ETL Listed",
    "enclosure": "NEMA 3R",
    "warranty": "4 years",
-   "price_low": 660,
-   "price_high": 860,
+   "price_low": 720,
+   "price_high": 720,
    "source_page": "https://evchargerindex.com/items/universal-wall-connector-1734412/"
   },
   {
@@ -4822,7 +4982,7 @@
    "safety_listing": "ETL Listed",
    "enclosure": null,
    "warranty": null,
-   "price_low": 760.59,
+   "price_low": 771.3,
    "price_high": 771.3,
    "source_page": "https://evchargerindex.com/items/westgate-evc-a-48a-mp-bt/"
   },
@@ -4925,6 +5085,26 @@
    "price_low": null,
    "price_high": null,
    "source_page": "https://evchargerindex.com/items/wolfbox-we40/"
+  },
+  {
+   "brand": "Xeal Energy",
+   "name": "Xeal Energy Xeal Pro E",
+   "model_number": "A30L-25J1-5, A30L-25J3-5",
+   "product_type": "Level 2",
+   "form_factor": "Wall-mounted",
+   "output_power_kw": 19.2,
+   "output_current_a": 80,
+   "input_voltage_v": 240,
+   "connector": null,
+   "plug": null,
+   "cable_length_ft": 25,
+   "es_certified": true,
+   "safety_listing": null,
+   "enclosure": null,
+   "warranty": null,
+   "price_low": null,
+   "price_high": null,
+   "source_page": "https://evchargerindex.com/items/xeal-energy-a30l-25j1-5-a30l-25j3-5/"
   }
  ]
 }
